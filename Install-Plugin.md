@@ -1,5 +1,5 @@
 #Installation Instructions
-The widget is not currently present in the official repositories of Wordpress, if you want to install it, you need to follow the followeing istruction. The operation is very simple!
+The widget is not currently present in the official repositories of Wordpress, if you want to install it, you need to follow the istruction below. The operation is very simple!
 
 ##On GitHub
 You need to get the latest version of Widget, to do this going in the release page of this project (https://github.com/bobboteck/Widget_GitHub_Organization/releases) download the latest Widget_GitHub_Organization.ZIP available, as show in figure.
